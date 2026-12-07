@@ -131,7 +131,7 @@ layout: default
   </tbody>
   </table>
 
-  <br><br><p><b>6). Apply design constraints</b></p>
+  <br><br><p><b>6). Find design constraints</b></p>
   <p>Find yield conditions. All internal forces are in the form F<sub>0</sub> + kρgA.</p>
   <img src="{{ page.image6 | relative_url }}" alt="{{ page.imagealt6 }}">
   <br><br><p>Find buckling conditions.</p>
@@ -143,7 +143,7 @@ layout: default
     <tr>
       <th>Member</th>
       <th>Constraint</th>
-      <th>Minimum Area</th>
+      <th>Minimum Cross Section Area (m<sup>2</sup>)</th>
     </tr>
   </thead>
   <tbody>
@@ -153,7 +153,7 @@ layout: default
       <td>
         <math>
           <mfrac>
-          <mrow><mi>5.62</mi></mrow>
+          <mrow><mi>5620</mi></mrow>
           <mrow><msub><mi>σ</mi><mi>y</mi></msub><mo>-</mo><mi>8.5ρg</mi></mrow>
           </mfrac>
         </math></td>
@@ -164,7 +164,7 @@ layout: default
       <td>
         <math>
           <mfrac>
-          <mrow><mi>48.75</mi></mrow>
+          <mrow><mi>48750</mi></mrow>
           <mrow><msub><mi>σ</mi><mi>y</mi></msub><mo>-</mo><mi>103.37ρg</mi></mrow>
           </mfrac>
         </math></td>
@@ -175,7 +175,7 @@ layout: default
       <td>
         <math>
           <mfrac>
-          <mrow><mi>45.97</mi></mrow>
+          <mrow><mi>45970</mi></mrow>
           <mrow><msub><mi>σ</mi><mi>y</mi></msub><mo>-</mo><mi>97.47ρg</mi></mrow>
           </mfrac>
         </math></td>
@@ -186,7 +186,7 @@ layout: default
       <td>
         <math>
           <mfrac>
-          <mrow><mi>18.75</mi></mrow>
+          <mrow><mi>18750</mi></mrow>
           <mrow><msub><mi>σ</mi><mi>y</mi></msub><mo>-</mo><mi>53.27ρg</mi></mrow>
           </mfrac>
         </math></td>
@@ -199,7 +199,7 @@ layout: default
           <mfrac>
           <mrow><mi>8.5ρg + </mi>
             <msqrt><mrow><mn>72.25</mn><msup><mi>ρ</mi><mn>2</mn></msup><msup><mi>g</mi><mn>2</mn></msup>
-            <mo>+</mo><mn>3.60</mn><msup><mi>π</mi><mn>2</mn></msup><mi>Eβ</mi></mrow></msqrt>
+            <mo>+</mo><mn>3597</mn><msup><mi>π</mi><mn>2</mn></msup><mi>Eβ</mi></mrow></msqrt>
           </mrow>
           <mrow><mi>0.32</mi><msup><mi>π</mi><mn>2</mn></msup><mi>Eβ</mi></mrow>
           </mfrac>
@@ -213,7 +213,7 @@ layout: default
           <mfrac>
           <mrow><mi>103.38ρg + </mi>
             <msqrt><mrow><mn>10687.42</mn><msup><mi>ρ</mi><mn>2</mn></msup><msup><mi>g</mi><mn>2</mn></msup>
-            <mo>+</mo><mn>4.62</mn><msup><mi>π</mi><mn>2</mn></msup><mi>Eβ</mi></mrow></msqrt>
+            <mo>+</mo><mn>4616</mn><msup><mi>π</mi><mn>2</mn></msup><mi>Eβ</mi></mrow></msqrt>
           </mrow>
           <mrow><mi>0.047</mi><msup><mi>π</mi><mn>2</mn></msup><mi>Eβ</mi></mrow>
           </mfrac>
@@ -225,7 +225,7 @@ layout: default
       <td>
         <math>
           <mfrac>
-            <mrow><mi>1538</mi></mrow>
+            <mrow><mi>1538000</mi></mrow>
             <mrow><mi>0.025E - 3278ρg</mi></mrow>
           </mfrac>
         </math>
@@ -233,6 +233,191 @@ layout: default
     </tr>
   </tbody>
   </table>
+
+  <br><br><p><b>7). Test potential materials and cross sections and compare total weights.</b></p>
+  <p>We consider a hollow circular tube and square tube to optimize weight. Assuming a radius to thickness ratio of 20, the circular tube has β = 1.59, and the square tube has β = 2.7. We therefore choose the square tube since larger β corresponds to a smaller minimum area from the buckling analysis. </p>
+  <p>Find minimum cross section area by testing all constraints for all members and finding the largest value. Find the total weight by summing W = ρgAL for all members, remembering to count double to account for both trusses.</p>
+  <p><b>Structural Steel (ASTM-A36):</b></p>
+  <table>
+  <thead>
+    <tr>
+      <th>Member</th>
+      <th>Constraint</th>
+      <th>Minimum Cross Section Area (m<sup>2</sup>)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>AD, CF</td>
+      <td>Yield</td>
+      <td>2.25 x 10<sup>-5</sup></td>
+    </tr>
+    <tr>
+      <td>BD, BF</td>
+      <td>Yield</td>
+      <td>2.01 x 10<sup>-4</sup></td>
+    </tr>
+    <tr>
+      <td>DE, EF</td>
+      <td>Yield</td>
+      <td>1.90 x 10<sup>-4</sup></td>
+    </tr>
+    <tr>
+      <td>BE</td>
+      <td>Yield</td>
+      <td>7.63 x 10<sup>-5</sup></td>
+    </tr>
+    <tr>
+      <td>AD, CF</td>
+      <td>Buckling</td>
+      <td>8.16 x 10<sup>-5</sup></td>
+    </tr>
+    <tr>
+      <td>BD, BF</td>
+      <td>Buckling</td>
+      <td>6.59 x 10<sup>-4</sup></td>
+    </tr>
+    <tr>
+      <td>All</td>
+      <td>Deflection</td>
+      <td>3.24 x 10<sup>-4</sup></td>
+    </tr>
+  </tbody>
+  </table> <br>
+  
+  <p><b>Aluminum (1100-H14):</b></p>
+  <table>
+  <thead>
+    <tr>
+      <th>Member</th>
+      <th>Constraint</th>
+      <th>Minimum Cross Section Area (m<sup>2</sup>)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>AD, CF</td>
+      <td>Yield</td>
+      <td>5.93 x 10<sup>-5</sup></td>
+    </tr>
+    <tr>
+      <td>BD, BF</td>
+      <td>Yield</td>
+      <td>5.28 x 10<sup>-4</sup></td>
+    </tr>
+    <tr>
+      <td>DE, EF</td>
+      <td>Yield</td>
+      <td>4.97 x 10<sup>-4</sup></td>
+    </tr>
+    <tr>
+      <td>BE</td>
+      <td>Yield</td>
+      <td>2.00 x 10<sup>-4</sup></td>
+    </tr>
+    <tr>
+      <td>AD, CF</td>
+      <td>Buckling</td>
+      <td>1.38 x 10<sup>-4</sup></td>
+    </tr>
+    <tr>
+      <td>BD, BF</td>
+      <td>Buckling</td>
+      <td>1.09 x 10<sup>-3</sup></td>
+    </tr>
+    <tr>
+      <td>All</td>
+      <td>Deflection</td>
+      <td>9.25 x 10<sup>-4</sup></td>
+    </tr>
+  </tbody>
+  </table> <br>
+
+  <p><b>Timber (Douglas Fir):</b></p>
+  <table>
+  <thead>
+    <tr>
+      <th>Member</th>
+      <th>Constraint</th>
+      <th>Minimum Cross Section Area (m<sup>2</sup>)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>AD, CF</td>
+      <td>Yield</td>
+      <td>5.62 x 10<sup>-5</sup></td>
+    </tr>
+    <tr>
+      <td>BD, BF</td>
+      <td>Yield</td>
+      <td>4.90 x 10<sup>-4</sup></td>
+    </tr>
+    <tr>
+      <td>DE, EF</td>
+      <td>Yield</td>
+      <td>4.62 x 10<sup>-4</sup></td>
+    </tr>
+    <tr>
+      <td>BE</td>
+      <td>Yield</td>
+      <td>1.88 x 10<sup>-4</sup></td>
+    </tr>
+    <tr>
+      <td>AD, CF</td>
+      <td>Buckling</td>
+      <td>3.19 x 10<sup>-4</sup></td>
+    </tr>
+    <tr>
+      <td>BD, BF</td>
+      <td>Buckling</td>
+      <td>2.49 x 10<sup>-3</sup></td>
+    </tr>
+    <tr>
+      <td>All</td>
+      <td>Deflection</td>
+      <td>4.96 x 10<sup>-3</sup></td>
+    </tr>
+  </tbody>
+  </table> 
+  <p>*Interestingly, the timber is slightly more resistant to yielding compared to the aluminum since it does not have a yield strength in the textbook, forcing ultimate strength to be used instead. However, it is less resistant to deflection and buckling due to a low modulus of elasticity.</p><br>
+
+  <p><b>Material Evaluation:</b></p>
+  <table>
+  <thead>
+    <tr>
+      <th>Material</th>
+      <th>Cross Section Area (m<sup>2</sup>)</th>
+      <th>Limiting Constraint</th>
+      <th>Total Weight (N)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Steel</td>
+      <td>6.59 x 10<sup>-4</sup></td>
+      <td>BD, BF Buckling</td>
+      <td>4417</td>
+    </tr>
+    <tr>
+      <td>Aluminum</td>
+      <td>1.09 x 10<sup>-3</sup></td>
+      <td>BD, BF Buckling</td>
+      <td>2519</td>
+    </tr>
+    <tr>
+      <td>Timber</td>
+      <td>4.96 x 10<sup>-3</sup></td>
+      <td>Deflection</td>
+      <td>1988</td>
+    </tr>
+  </tbody>
+  </table>
+  
+  <br><br><p><b>7). Final Design Presentation</b></p>
+  <p>We choose the material resulting in the least total weight, timber. One potential drawback for this choice of material is that since we used ultimate strength instead of yield strength specifically for timber, the design would break while it would only yield for the other materials.</p>
+  <img src="{{ page.image9 | relative_url }}" alt="{{ page.imagealt9 }}">
+  <br><br><p><b>Final design total weights of two trusses: 1988 N</b></p>
 
   <a href="{{ "/projects/" | relative_url }}" class="back-link">
     <i class="bi bi-arrow-left-circle-fill" aria-hidden="true"></i> Back to Projects

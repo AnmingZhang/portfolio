@@ -22,5 +22,6 @@ image7: /assets/images/buckling-analysis.png
 imagealt7: buckling analysis
 image8: /assets/images/deflection-analysis.png
 imagealt8: deflection analysis
+image9: /assets/images/final-drawings.png
+imagealt9: final drawings
 ---
-
