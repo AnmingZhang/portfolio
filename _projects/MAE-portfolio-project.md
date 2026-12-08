@@ -1,10 +1,8 @@
 ---
 layout: project
-title: MAE Portfolio Project
+title: ENGRD 2020 Portfolio Project
 description: Truss design
 technologies:
-  - MATLAB
-  - Python
 featured: true   # change to true to always show this project on your home page
 image1: /assets/images/initial-sketches.png
 imagealt1: initial sketches

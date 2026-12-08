@@ -16,6 +16,7 @@ layout: default
   {% if page.description %}<p class="lede">{{ page.description }}</p>{% endif %}
 
   <p><b>1). Establish design requirements</b></p>
+  <p>We are tasked to design a truss with the following requirements:</p>
   <ul>
     <li>L = 12 m</li>
     <li>width = 2.0 m</li>
@@ -235,7 +236,10 @@ layout: default
   </table>
 
   <br><br><p><b>7). Test potential materials and cross sections and compare total weights.</b></p>
-  <p>We consider a hollow circular tube and square tube to optimize weight. Assuming a radius to thickness ratio of 20, the circular tube has β = 1.59, and the square tube has β = 2.7. We therefore choose the square tube since larger β corresponds to a smaller minimum area from the buckling analysis. </p>
+  <p>We consider three potential materials: steel, aluminum, and timber.</p>
+  <p>We decide between a hollow circular tube and square tube, which both optimize weight over solid cross sections. Both have similar bending moments of inertia, so we choose the square tube due to flat faces and easier connections. We choose a radius to thickness ratio of 40, corresponding to a β value of around 1.67. 
+    However, for timber beams specifically, thin-walled tubes is impractical, so we will consider a full square beam (β = 1/12).
+  </p>
   <p>Find minimum cross section area by testing all constraints for all members and finding the largest value. Find the total weight by summing W = ρgAL for all members, remembering to count double to account for both trusses.</p>
   <p><b>Structural Steel (ASTM-A36):</b></p>
   <table>
@@ -270,12 +274,12 @@ layout: default
     <tr>
       <td>AD, CF</td>
       <td>Buckling</td>
-      <td>8.16 x 10<sup>-5</sup></td>
+      <td>1.04 x 10<sup>-4</sup></td>
     </tr>
     <tr>
       <td>BD, BF</td>
       <td>Buckling</td>
-      <td>6.59 x 10<sup>-4</sup></td>
+      <td>8.49 x 10<sup>-4</sup></td>
     </tr>
     <tr>
       <td>All</td>
@@ -318,12 +322,12 @@ layout: default
     <tr>
       <td>AD, CF</td>
       <td>Buckling</td>
-      <td>1.38 x 10<sup>-4</sup></td>
+      <td>1.75 x 10<sup>-4</sup></td>
     </tr>
     <tr>
       <td>BD, BF</td>
       <td>Buckling</td>
-      <td>1.09 x 10<sup>-3</sup></td>
+      <td>1.40 x 10<sup>-3</sup></td>
     </tr>
     <tr>
       <td>All</td>
@@ -366,12 +370,12 @@ layout: default
     <tr>
       <td>AD, CF</td>
       <td>Buckling</td>
-      <td>3.19 x 10<sup>-4</sup></td>
+      <td>1.82 x 10<sup>-3</sup></td>
     </tr>
     <tr>
       <td>BD, BF</td>
       <td>Buckling</td>
-      <td>2.49 x 10<sup>-3</sup></td>
+      <td>1.50 x 10<sup>-2</sup></td>
     </tr>
     <tr>
       <td>All</td>
@@ -395,29 +399,31 @@ layout: default
   <tbody>
     <tr>
       <td>Steel</td>
-      <td>6.59 x 10<sup>-4</sup></td>
+      <td>8.49 x 10<sup>-4</sup></td>
       <td>BD, BF Buckling</td>
-      <td>4417</td>
+      <td>5690</td>
     </tr>
     <tr>
       <td>Aluminum</td>
-      <td>1.09 x 10<sup>-3</sup></td>
+      <td>1.40 x 10<sup>-3</sup></td>
       <td>BD, BF Buckling</td>
-      <td>2519</td>
+      <td>3235</td>
     </tr>
     <tr>
       <td>Timber</td>
-      <td>4.96 x 10<sup>-3</sup></td>
+      <td>1.50 x 10<sup>-2</sup></td>
       <td>Deflection</td>
-      <td>1988</td>
+      <td>6012</td>
     </tr>
   </tbody>
   </table>
   
   <br><br><p><b>8). Final Design Presentation</b></p>
-  <p>We choose the material resulting in the least total weight, timber. One potential drawback for this choice of material is that since we used ultimate strength instead of yield strength specifically for timber, the design would break while it would only yield for the other materials.</p>
+  <p>We choose the material resulting in the least total weight, aluminum. This design minimizes total weight, so stability could be improved by increasing the thickness of the members or adding more members.
+    Also, since buckling in beams BD and BF governs the minimum cross section area, other beams could potentially be resized to further optimize weight. </p>
   <img src="{{ page.image9 | relative_url }}" alt="{{ page.imagealt9 }}">
-  <br><br><p><b>Final design total weights of two trusses: 1988 N</b></p>
+  <br><br><p><b>Final design total weights of two trusses: 3235 N</b></p>
+  <p><b>Total mass of two trusses: 330 kg</b></p>
 
   <a href="{{ "/projects/" | relative_url }}" class="back-link">
     <i class="bi bi-arrow-left-circle-fill" aria-hidden="true"></i> Back to Projects
