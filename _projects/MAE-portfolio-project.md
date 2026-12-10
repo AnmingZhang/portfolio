@@ -2,6 +2,7 @@
 layout: project
 title: ENGRD 2020 Portfolio Project
 description: Truss design
+image: /assets/images/final-drawings.png
 technologies:
 featured: true   # change to true to always show this project on your home page
 detail: <b>1). Establish design requirements</b><p>We are tasked to design a truss with the following requirements:</p>

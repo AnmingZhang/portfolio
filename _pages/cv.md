@@ -32,10 +32,14 @@ Currently studying mechanical and aerospace engineering at Cornell.
 ---
 
 ## Projects
-- **Project title**:  
-  *One line about what it was*  
-  - What you did  
-  - What came of it  
+- **Go-Kart Project**:  <br>(July - September 2026)<br>
+  - Designed a complete go-kart using Fusion 360, including parts, assemblies, and drawings  
+  - Developed Ackermann steering mechanism consisting of kingpins, tie rods, pitman arm, and universal-joint steering column
+  - Designed custom drivetrain consisting of chain and sprocket power transmission system
+  - Developed mechanical braking system with brake pedal and clevis, cable, caliper, rotor, and pads
+  - Performed static finite element analysis using Fusion on structural components to evaluate stress, strain, and deformation under potential circumstances
+ 
+
 
 ---
 
@@ -53,16 +57,16 @@ Currently studying mechanical and aerospace engineering at Cornell.
 ---
 -->
 ## Extracurricular Activities
-**Cornell University Sustainable Design, Currents Subteam Member**	(August 2026 - Present)
-<br>-Developing improved HVAC systems that conserve energy for large rooms
-<br>-Working with thermodynamic modeling to predict time for rooms to reach target temperature
+- **Cornell University Sustainable Design, Currents Subteam Member**	<br>(August 2026 - Present) <br>
+  - Developing improved HVAC systems that conserve energy for large rooms<br>
+  - Working with thermodynamic modeling to predict time for rooms to reach target temperature
 
 
-**Quarry Lane Robotics Team, Software Subteam Member**	(August 2022 - May 2025)
-<br>-Designed, built, programmed, wired, and tested functional robots in team setting
-<br>-Programmed subsystems, commands, and subsystem integration using Java
-<br>-Collaborated with mechanical subteam on fabrication, assembly, and robot testing
-<br>-Developed critical communication, documentation, and project management skills
+- **Quarry Lane Robotics Team, Software Subteam Member**	<br>(August 2022 - May 2025)<br>
+  - Designed, built, programmed, wired, and tested functional robots in team setting<br>
+  - Programmed subsystems, commands, and subsystem integration using Java<br>
+  - Collaborated with mechanical subteam on fabrication, assembly, and robot testing<br>
+  - Developed critical communication, documentation, and project management skills
 
 ---
 
