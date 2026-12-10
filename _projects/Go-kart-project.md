@@ -11,7 +11,7 @@ detail: <object
   width="100%" 
   height="600px">
   <p>Your browser does not support inline PDFs. 
-     <a href="/assets/Go-Kart-Project.pdf">Download the PDF</a> instead.
+     <a href="/workspaces/portfolio/assets/Go-Kart-Project.pdf">Download the PDF</a> instead.
   </p>
     </object>
 
