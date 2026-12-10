@@ -22,12 +22,12 @@ detail: <b>1). Establish design requirements</b><p>We are tasked to design a tru
     <li>Goal - minimize total weight</li>
   </ul>
   <br><br><p><b>2). Propose potential designs</b></p>
-  <img src="/workspaces/portfolio/assets/images/initial-sketches.png" alt="{{ page.imagealt1 }}">
+  <img src="/portfolio/assets/images/initial-sketches.png" alt="{{ page.imagealt1 test }}">
   
   <br><br><p>I chose the first design due to the fewer number of beams, potentially reducing cost and calculations. I set h to be 2.5 m, which is in the desired range of 2-3.</p>
   <br><br><p><b>3). Draw FBD's of overall design and internal loads.</b></p>
   <p>We assume the weights of the members can be modeled as being distributed evenly to the pins at each end.</p>
-  <img src="/workspaces/portfolio/assets/images/fbds.png" alt="{{ page.imagealt2 }}"> <br>
+  <img src="/portfolio/assets/images/fbds.png" alt="{{ page.imagealt2 }}"> <br>
   
   <br><br><p><b>4). Find lengths and weights of each member, leaving weight as a variable to be set at the end based on chosen material and cross section.</b></p>
   <p>Use W = ρgAL, and set w = ρgA, which we assume to be the same for each member.</p>
@@ -75,13 +75,13 @@ detail: <b>1). Establish design requirements</b><p>We are tasked to design a tru
     <li>Since there are two trusses, each bears 15 kN, so ωL = 15 kN</li>
   </ul>
   <p>Find reactions at boundaries (roller, pin).</p>
-  <img src="/workspaces/portfolio/assets/images/boundary-reactions.png" alt="{{ page.imagealt3 }}">
+  <img src="/portfolio/assets/images/boundary-reactions.png" alt="{{ page.imagealt3 }}">
   <br><br><p>Find reactions at deck (F<sub>1</sub>, F<sub>2</sub>). Use superposition to analyze beam bending of each reaction, then use the compatibility condition that B does not deflect due to the middle support. </p>
-  <img src="/workspaces/portfolio/assets/images/deck-reactions.png" alt="{{ page.imagealt4 }}">
+  <img src="/portfolio/assets/images/deck-reactions.png" alt="{{ page.imagealt4 }}">
   
   <p>*Notice that E and I cancel out, meaning the material of the deck does not impact load distribution.</p>
   <p>Find internal forces by analyzing each joint. </p>
-  <img src="/workspaces/portfolio/assets/images/truss-analysis.png" alt="{{ page.imagealt5 }}"> <br><br>
+  <img src="/portfolio/assets/images/truss-analysis.png" alt="{{ page.imagealt5 }}"> <br><br>
   <table>
   <thead>
     <tr>
@@ -121,11 +121,11 @@ detail: <b>1). Establish design requirements</b><p>We are tasked to design a tru
 
   <br><br><p><b>6). Find design constraints</b></p>
   <p>Find yield conditions. All internal forces are in the form F<sub>0</sub> + kρgA.</p>
-  <img src="/workspaces/portfolio/assets/images/yield-analysis.png" alt="{{ page.imagealt6 }}">
+  <img src="/portfolio/assets/images/yield-analysis.png" alt="{{ page.imagealt6 }}">
   <br><br><p>Find buckling conditions.</p>
-  <img src="/workspaces/portfolio/assets/images/buckling-analysis.png" alt="{{ page.imagealt7 }}">
+  <img src="/portfolio/assets/images/buckling-analysis.png" alt="{{ page.imagealt7 }}">
   <br><br><p>Find deflection condition using unit load method.</p>
-  <img src="/workspaces/portfolio/assets/images/deflection-analysis.png" alt="{{ page.imagealt8 }}"> <br><br>
+  <img src="/portfolio/assets/images/deflection-analysis.png" alt="{{ page.imagealt8 }}"> <br><br>
   <table>
   <thead>
     <tr>
@@ -408,7 +408,7 @@ detail: <b>1). Establish design requirements</b><p>We are tasked to design a tru
   <br><br><p><b>8). Final Design Presentation</b></p>
   <p>We choose the material resulting in the least total weight, aluminum. This design minimizes total weight, so stability could be improved by increasing the thickness of the members or adding more members.
     Also, since buckling in beams BD and BF governs the minimum cross section area, other beams could potentially be resized to further optimize weight. </p>
-  <img src="/workspaces/portfolio/assets/images/final-drawings.png" alt="{{ page.imagealt9 }}">
+  <img src="/portfolio/assets/images/final-drawings.png" alt="{{ page.imagealt9 }}">
   <br><br><p><b>Final design total weights of two trusses - 3235 N</b></p>
   <p><b>Total mass of two trusses - 330 kg</b></p>
 
